@@ -4,19 +4,30 @@ Tugas 5 React Data Fetching & Search — Daffa Aufany Febrianto (103122400029).
 
 Aplikasi React ini mengambil daftar pengguna dari [JSONPlaceholder](https://jsonplaceholder.typicode.com/users) dan menampilkan ID, nama, username, email, telepon, serta situs web dalam [Table shadcn/ui](https://ui.shadcn.com/docs/components/table). Pada layar kecil, setiap baris disusun vertikal agar kontak mudah dibaca.
 
+## Screenshot Output
+
+![Tampilan Direktori Pengguna dengan kolom pencarian dan tabel kontak](./screenshot/output.png)
+
 ## Menjalankan aplikasi
 
 Gunakan Node.js 22.12+ atau Node.js 24 dengan npm. Koneksi internet diperlukan untuk instalasi dan pengambilan data.
 
-Dari direktori utama repositori, jalankan perintah berikut.
+Untuk instalasi pertama, jalankan perintah berikut dari direktori utama repositori. Lewati `cd` jika terminal sudah berada di folder tugas Daffa.
 
 ```sh
 cd "103122400029_Daffa Aufany F"
 npm ci
+```
+
+Setelah dependensi terpasang, jalankan aplikasi dari folder tugas dengan perintah berikut.
+
+```sh
 npm run dev
 ```
 
-Buka alamat lokal yang ditampilkan Vite di terminal, biasanya [http://localhost:5173](http://localhost:5173). Jika terminal sudah berada di folder tugas Daffa, lewati perintah `cd`.
+Buka alamat lokal yang ditampilkan Vite di terminal, biasanya [http://localhost:5173](http://localhost:5173). Tekan `Ctrl+C` di terminal tersebut untuk menghentikan server.
+
+Untuk penggunaan berikutnya, cukup jalankan `npm run dev`. Jika perlu menginstal ulang dependensi dengan `npm ci`, hentikan server terlebih dahulu agar Windows tidak mengunci berkas di `node_modules`.
 
 Untuk membuat dan memeriksa versi produksi, jalankan `npm run build`, lalu `npm run preview`.
 
