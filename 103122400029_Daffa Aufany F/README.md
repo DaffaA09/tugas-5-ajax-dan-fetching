@@ -6,7 +6,29 @@ Aplikasi React ini mengambil daftar pengguna dari [JSONPlaceholder](https://json
 
 ## Screenshot Output
 
+### 1. Tampilan utama
+
+Tabel menampilkan 10 pengguna dari JSONPlaceholder beserta ID, nama, username, email, nomor telepon, dan situs web.
+
 ![Tampilan Direktori Pengguna dengan kolom pencarian dan tabel kontak](./screenshot/output.png)
+
+### 2. Hasil pencarian
+
+Saat pengguna mengetik `Leanne`, tabel hanya menampilkan Leanne Graham. Pencarian memfilter data yang sudah tersimpan tanpa mengirim permintaan baru ke API.
+
+![Hasil pencarian Leanne dengan satu baris data](./screenshot/search.png)
+
+### 3. Pengguna tidak ditemukan
+
+Kata kunci `abcdefg` tidak cocok dengan data pengguna mana pun. Tombol **Hapus pencarian** mengembalikan seluruh daftar.
+
+![Pesan Pengguna tidak ditemukan dan tombol Hapus pencarian](./screenshot/not-found.png)
+
+### 4. Data gagal dimuat
+
+Saat koneksi internet terputus, aplikasi menampilkan pesan gagal memuat data. Setelah koneksi pulih, pengguna dapat memilih **Coba lagi**.
+
+![Pesan Data pengguna gagal dimuat dan tombol Coba lagi](./screenshot/error.png)
 
 ## Menjalankan aplikasi
 
